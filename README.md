@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 # Medical E-commerce Website
+=======
+# Medical-E-commerce-Website
+
+>>>>>>> b29a9585dfb20af5a9e053769f976fee85e2fffb
 
 A professional e-commerce platform for medical, hospital, and lab products built with React frontend and Django backend.
 
