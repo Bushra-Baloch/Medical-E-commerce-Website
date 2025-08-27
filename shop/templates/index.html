@@ -1,10 +1,83 @@
+{% load static %}
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medical Supplies Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Welcome to Medical Supplies Store</h1>
-    <p>This is the homepage.</p>
+<body class="bg-gray-100">
+
+    <!-- ✅ Navigation Bar -->
+    <nav class="bg-gray-800 p-4 flex justify-between items-center">
+        <div class="text-white font-bold text-xl">Medical Supplies</div>
+        <div class="flex">
+            <input type="text" class="w-64 p-2 border border-gray-600 rounded-l-md focus:outline-none text-black" placeholder="Search for products...">
+            <button class="p-2 bg-blue-500 text-white rounded-r-md hover:bg-blue-600">Search</button>
+        </div>
+    </nav>
+
+    <!-- ✅ Hero Section -->
+    <section class="bg-cover bg-center h-screen" style="background-image: url('{% static 'images/hero.jpg' %}');">
+        <div class="flex items-center justify-center h-full bg-black bg-opacity-50">
+            <div class="text-center text-white">
+                <h1 class="text-5xl font-bold mb-4">Your Trusted Medical Store Online</h1>
+                <p class="text-xl">Providing the best medical supplies for your needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Search Bar (Hero ke baad) -->
+    <div class="flex justify-center mt-4">
+        <input type="text" class="w-1/2 p-2 border border-gray-300 rounded-l-md focus:outline-none" placeholder="Search for products...">
+        <button class="p-2 bg-blue-500 text-white rounded-r-md hover:bg-blue-600">Search</button>
+    </div>
+
+    <!-- ✅ Product Cards -->
+    <section class="container mx-auto mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <!-- Hand Sanitizer -->
+        <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="{% static 'images/hand-sanitizer.jpg' %}" alt="Hand Sanitizer" class="w-full h-40 object-cover mb-4 rounded-md">
+            <h2 class="text-lg font-bold mb-2">Hand Sanitizer</h2>
+            <p class="text-gray-600 mb-2">$5.99</p>
+            <button class="w-full bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600">Add to Cart</button>
+        </div>
+
+        <!-- Surgical Mask -->
+        <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="{% static 'images/surgical-mask.jpg' %}" alt="Surgical Mask" class="w-full h-40 object-cover mb-4 rounded-md">
+            <h2 class="text-lg font-bold mb-2">Surgical Mask</h2>
+            <p class="text-gray-600 mb-2">$9.99</p>
+            <button class="w-full bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600">Add to Cart</button>
+        </div>
+
+        <!-- Thermometer -->
+        <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="{% static 'images/thermometer.jpg' %}" alt="Thermometer" class="w-full h-40 object-cover mb-4 rounded-md">
+            <h2 class="text-lg font-bold mb-2">Thermometer</h2>
+            <p class="text-gray-600 mb-2">$14.99</p>
+            <button class="w-full bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600">Add to Cart</button>
+        </div>
+
+        <!-- Pain Relievers -->
+        <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="{% static 'images/pain-relievers.jpg' %}" alt="Pain Relievers" class="w-full h-40 object-cover mb-4 rounded-md">
+            <h2 class="text-lg font-bold mb-2">Pain Relievers</h2>
+            <p class="text-gray-600 mb-2">$7.99</p>
+            <button class="w-full bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600">Add to Cart</button>
+        </div>
+
+        <!-- Antiseptic Creams -->
+        <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="{% static 'images/antiseptic-cream.jpg' %}" alt="Antiseptic Creams" class="w-full h-40 object-cover mb-4 rounded-md">
+            <h2 class="text-lg font-bold mb-2">Antiseptic Creams</h2>
+            <p class="text-gray-600 mb-2">$6.99</p>
+            <button class="w-full bg-blue-500 text-white p-2 rounded-md hover:bg-blue-600">Add to Cart</button>
+        </div>
+
+    </section>
+
 </body>
 </html>
